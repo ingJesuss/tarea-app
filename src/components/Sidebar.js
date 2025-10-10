@@ -27,7 +27,7 @@ const Sidebar = ({ user, onSignOut, onNewTask }) => {
       {/* Sidebar */}
       <aside
         className={`
-          fixed top-0 left-0 h-full w-64 bg-gradient-to-b from-sky-500 to-indigo-600 text-white flex flex-col z-40
+          fixed top-0 left-0 h-screen w-64 bg-gradient-to-b from-sky-500 to-indigo-600 text-white flex flex-col z-40
           transition-transform duration-300 ease-in-out
           ${isOpen ? "translate-x-0" : "-translate-x-full"} 
           md:translate-x-0 md:static
